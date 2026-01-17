@@ -178,7 +178,8 @@ class MamyFluxConverter(ctk.CTk):
             corner_radius=8,
             fg_color="#00d4ff",
             button_color="#00a8cc",
-            button_hover_color="#0088aa"
+            button_hover_color="#0088aa",
+            text_color="#000000"
         )
         self.combo_from.set("MF")
         self.combo_from.pack(fill="x")
@@ -212,7 +213,8 @@ class MamyFluxConverter(ctk.CTk):
             corner_radius=8,
             fg_color="#00d4ff",
             button_color="#00a8cc",
-            button_hover_color="#0088aa"
+            button_hover_color="#0088aa",
+            text_color="#000000"
         )
         self.combo_to.set("kMF")
         self.combo_to.pack(fill="x")
@@ -226,7 +228,8 @@ class MamyFluxConverter(ctk.CTk):
             font=ctk.CTkFont(size=16, weight="bold"),
             corner_radius=12,
             fg_color="#00d4ff",
-            hover_color="#00a8cc"
+            hover_color="#00a8cc",
+            text_color="#000000"
         )
         self.convert_button.pack(fill="x", pady=(0, 20))
         
